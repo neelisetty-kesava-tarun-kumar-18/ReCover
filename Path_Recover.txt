@@ -1,0 +1,7 @@
+If you mistakenly delete the Path variable from your System Variables, do not shut down or restart your laptop. Instead, follow these steps to recover it:
+1. Open PowerShell.
+2. Run the following command in PowerShell
+	cmd : $env:Path
+3. Copy the output: PowerShell will display a list of directory paths (separated by semicolons). Highlight and copy the entire output.
+4. Open Environment Variables: Search for "Edit the system environment variables" in the Start menu, open it, and click the Environment Variables button.
+5. Restore the Path variable: Under the System variables section, click New, set the variable name as Path, and paste the directory paths you copied into the variable value field. Click OK to save.
